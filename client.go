@@ -39,7 +39,7 @@ const (
 )
 
 // Version is the SDK version sent in the User-Agent header.
-const Version = "0.1.0"
+const Version = "0.3.0"
 
 // ClientOptions configures a Client. The zero value is valid.
 type ClientOptions struct {

@@ -200,11 +200,11 @@ type UpdateProductParams struct {
 	ID string `json:"id" api:"id,required"`
 	// Email the owner when the price goes at or below this amount (on the free plan, for the first 5 products with an alert). null removes it.
 	TargetPrice *float64 `json:"target_price" api:"target_price"`
-	// Minutes between two checks (1440 = daily). Checks faster than daily need a plan or a credit pack: every 60 minutes with a pack or Starter, 30 with Pro, 5 with Business. Default: 1440.
+	// Minutes between two checks (1440 = daily). Checks faster than daily need a plan or a credit pack: every 60 minutes with a pack or Starter, 30 with Pro, 5 with Business.
 	IntervalMinutes *int64 `json:"interval_minutes" api:"interval_minutes"`
-	// Email when the price drops or the product is back in stock (on the free plan, for the first 5 products with an alert)
+	// Email when the price drops or the product is back on the market (on the free plan, for the first 5 products with an alert)
 	AlertOnDrop *bool `json:"alert_on_drop" api:"alert_on_drop"`
-	// Stop checking (and charging) for now; false resumes
+	// Stop checking (and charging) for now; false resumes, unless our team paused it (paused_by_team)
 	Paused *bool `json:"paused" api:"paused"`
 }
 
